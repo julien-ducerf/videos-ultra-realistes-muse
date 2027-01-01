@@ -1,0 +1,5 @@
+name: "videos-ultra-realistes"
+title: "Vidéos ultra réalistes"
+description: "Générer des vidéos IA ultra réalistes en parcours validé avec l'utilisateur : questions de cadrage, développement de l'idée, découpage en plans, images de référence des personnages et du décor, puis prompt en 10 blocs et génération."
+category: "Media and creation"
+include_in_prompt: true
